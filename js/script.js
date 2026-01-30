@@ -67,4 +67,52 @@ document.addEventListener('DOMContentLoaded', () => {
             navLinks.classList.toggle('active');
         });
     }
+
+    // --- Scroll Spy & Active Link ---
+    const sections = document.querySelectorAll('header[id], section[id]');
+    const navItems = document.querySelectorAll('.nav-links a[href^="#"]');
+
+    function highlightNavLink() {
+        let current = '';
+        const scrollY = window.scrollY;
+        
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+            // Offset for fixed header
+            if (scrollY >= (sectionTop - 150)) {
+                current = section.getAttribute('id');
+            }
+        });
+
+        // If at the very top, set to first section (usually home)
+        if (scrollY < 100) {
+            if (navItems.length > 0) {
+                 const firstHref = navItems[0].getAttribute('href').substring(1);
+                 if (document.getElementById(firstHref)) {
+                     current = firstHref;
+                 }
+            }
+        }
+
+        navItems.forEach(link => {
+            link.classList.remove('active');
+            if (current && link.getAttribute('href') === '#' + current) {
+                link.classList.add('active');
+            }
+        });
+    }
+
+    window.addEventListener('scroll', highlightNavLink);
+    // Call once to set initial state
+    setTimeout(highlightNavLink, 100); 
+
+    // --- Close Mobile Menu on Link Click ---
+    navItems.forEach(link => {
+        link.addEventListener('click', () => {
+            if (navLinks.classList.contains('active')) {
+                navLinks.classList.remove('active');
+            }
+        });
+    });
 });

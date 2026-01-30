@@ -35,6 +35,12 @@ const translations = {
         f5_title: "安全设置中心，自主掌控账户安全",
         f5_desc: "随时修改 REED 钱包密码和 NFC 卡密码，定期更换密码，进一步提升账户安全等级。",
 
+        f6_title: "内置 DApp 浏览器，畅游去中心化世界",
+        f6_sub1: "热门应用直达",
+        f6_desc1: "精选 AAVE, Curve, Uniswap 等优质 DApp，一键连接，即刻体验 DeFi 魅力。",
+        f6_sub2: "全网自由搜寻",
+        f6_desc2: "支持输入网址或关键词，快速发现并访问任意去中心化应用，无缝连接 Web3 生态。",
+
         footer_rights: "© 2026 REED Wallet. 保留所有权利。"
     },
     en: {
@@ -71,7 +77,14 @@ const translations = {
         f4_desc2: "Customize receiving address for efficient cross-chain trading.",
 
         f5_title: "Security Center",
+        f5_sub: "Security Guarantee",
         f5_desc: "Full control of account security. Modify passwords and NFC pins anytime to enhance protection.",
+
+        f6_title: "Built-in DApp Browser",
+        f6_sub1: "Popular DApps Access",
+        f6_desc1: "Curated list of top DApps like AAVE, Curve, Uniswap. Connect and experience DeFi instantly.",
+        f6_sub2: "Free Exploration",
+        f6_desc2: "Search by URL or keywords to discover and access any decentralized application seamlessly.",
 
         footer_rights: "© 2026 REED Wallet. All rights reserved."
     }
